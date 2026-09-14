@@ -458,15 +458,72 @@ export default function NFCCard() {
             </p>
 
             {/* Clean Normal Text Paragraphs */}
-            <div className="text-[12.5px] leading-relaxed text-[#3c4a42] space-y-3.5">
+            <div className="text-[12px] sm:text-[12.5px] leading-relaxed text-[#3c4a42] space-y-3">
               <p>
-                Mr. KM Anil Kumar is a distinguished businessman and hospitality professional associated with <strong>KMA Resorts Private Limited</strong>, operating <strong>Malabar Heritage Resorts and Spa</strong>, Manjeri, and <strong>Malabar Kovilakam</strong>, Kottakkal Puthoor. His business interests reflect his commitment to hospitality, tourism, quality service, and professional management.
+                Mr. KM Anil Kumar is a distinguished businessman, hospitality professional, and community leader with extensive experience in <strong>hospitality, business associations, social organisations, sports administration, and public service</strong>.
               </p>
               <p>
-                A former Deputy Collector, Government of Kerala, Mr. Kumar has also held several prominent leadership positions, including District Governor of Lions Clubs International, State President of the Kerala Roller Skating Association, and President of the Federation of Kerala Hotel Association – Malappuram.
+                He is associated with <strong>KMA Resorts Private Limited</strong>, operating <strong>Malabar Heritage Resorts and Spa, Manjeri</strong>, and <strong>Malabar Kovilakam, Kottakkal Puthoor</strong>. He also serves as <strong>Managing Director of Elephant Cave Vythiri Resorts Pvt. Ltd.</strong>
               </p>
-              <p>
-                His journey combines business, hospitality, community service, sports administration, and leadership, with a strong commitment to professional excellence and social development.
+
+              {/* Key Leadership & Professional Positions */}
+              <div className="pt-2.5 pb-1 border-t border-[#e8dec8]">
+                <h4 
+                  className="text-[13px] sm:text-[13.5px] font-bold text-[#0e3124] mb-2"
+                  style={{ fontFamily: "'Playfair Display', Georgia, serif" }}
+                >
+                  Key Leadership & Professional Positions
+                </h4>
+                <ul className="space-y-1.5 pl-0.5">
+                  <li className="flex items-start gap-2">
+                    <span className="w-1.5 h-1.5 rounded-full bg-[#c89838] mt-1.5 flex-shrink-0" />
+                    <span><strong>President</strong> – Rotary Club, Manjeri</span>
+                  </li>
+                  <li className="flex items-start gap-2">
+                    <span className="w-1.5 h-1.5 rounded-full bg-[#c89838] mt-1.5 flex-shrink-0" />
+                    <span><strong>Past President</strong> – Junior Chamber International (JCI)</span>
+                  </li>
+                  <li className="flex items-start gap-2">
+                    <span className="w-1.5 h-1.5 rounded-full bg-[#c89838] mt-1.5 flex-shrink-0" />
+                    <span><strong>President</strong> – Kerala Roller Skating Association</span>
+                  </li>
+                  <li className="flex items-start gap-2">
+                    <span className="w-1.5 h-1.5 rounded-full bg-[#c89838] mt-1.5 flex-shrink-0" />
+                    <span><strong>President</strong> – Federation of Kerala Hotel Association, Malappuram</span>
+                  </li>
+                  <li className="flex items-start gap-2">
+                    <span className="w-1.5 h-1.5 rounded-full bg-[#c89838] mt-1.5 flex-shrink-0" />
+                    <span><strong>State Vice President</strong> – Classified Hotels and Resorts Association of Kerala</span>
+                  </li>
+                  <li className="flex items-start gap-2">
+                    <span className="w-1.5 h-1.5 rounded-full bg-[#c89838] mt-1.5 flex-shrink-0" />
+                    <span><strong>Former District Governor</strong> – Lions Clubs International</span>
+                  </li>
+                  <li className="flex items-start gap-2">
+                    <span className="w-1.5 h-1.5 rounded-full bg-[#c89838] mt-1.5 flex-shrink-0" />
+                    <span><strong>Former Secretary</strong> – Petroleum Dealers Association</span>
+                  </li>
+                  <li className="flex items-start gap-2">
+                    <span className="w-1.5 h-1.5 rounded-full bg-[#c89838] mt-1.5 flex-shrink-0" />
+                    <span><strong>Former General Secretary</strong> – Kerala Corrugated Carton Manufacturers Association</span>
+                  </li>
+                  <li className="flex items-start gap-2">
+                    <span className="w-1.5 h-1.5 rounded-full bg-[#c89838] mt-1.5 flex-shrink-0" />
+                    <span><strong>Managing Director</strong> – Elephant Cave Vythiri Resorts Pvt. Ltd.</span>
+                  </li>
+                  <li className="flex items-start gap-2">
+                    <span className="w-1.5 h-1.5 rounded-full bg-[#c89838] mt-1.5 flex-shrink-0" />
+                    <span><strong>Hospitality & Business Leader</strong> – KMA Resorts Private Limited</span>
+                  </li>
+                  <li className="flex items-start gap-2">
+                    <span className="w-1.5 h-1.5 rounded-full bg-[#c89838] mt-1.5 flex-shrink-0" />
+                    <span><strong>Former Government Official</strong></span>
+                  </li>
+                </ul>
+              </div>
+
+              <p className="pt-2 border-t border-[#e8dec8]">
+                His professional journey reflects a strong commitment to <strong>entrepreneurship, hospitality, organisational leadership, community service, sports development, and industry representation</strong>.
               </p>
             </div>
           </div>
