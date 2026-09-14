@@ -6,6 +6,7 @@ import {
   Check, 
   Copy, 
   ExternalLink,
+  Globe,
   X
 } from 'lucide-react';
 import QRCodeModal from '@/components/QRCodeModal';
@@ -19,6 +20,8 @@ export default function NFCCard() {
   const phone = "+919349991818";
   const formattedPhone = "+91 93499 91818";
   const email = "anilmalabar@gmail.com";
+  const websiteUrl = "https://www.malabarkovilakam.com/";
+  const displayWebsite = "www.malabarkovilakam.com";
   const heritageMapUrl = "https://share.google/oKcuEzf1Es9DCmA35";
   const kovilakamMapUrl = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent("Malabar Kovilakam, Kottakkal Puthoor, Kerala, India")}`;
   const whatsappUrl = "https://wa.me/919349991818?text=Hello%20Mr.%20KM%20Anil%20Kumar%2C%20I%20connected%20with%20you%20via%20your%20Digital%20Card.";
@@ -78,8 +81,8 @@ export default function NFCCard() {
         </svg>
 
         {/* ===================== TOP HEADER / LOGO ===================== */}
-        <div className="relative z-10 flex flex-col items-center justify-center pt-2 sm:pt-3 pb-0 px-4 flex-shrink-0">
-          <div className="relative w-44 h-13 sm:h-16">
+        <div className="relative z-10 flex flex-col items-center justify-center pt-1 sm:pt-2 pb-0 px-4 flex-shrink-0">
+          <div className="relative w-40 sm:w-44 h-11 sm:h-13">
             <Image
               src="/images/logo.png"
               alt="Malabar Heritage Resorts and Spa"
@@ -91,18 +94,18 @@ export default function NFCCard() {
         </div>
 
         {/* ===================== PROFILE PHOTO & TITLES ===================== */}
-        <div className="relative z-10 flex flex-col items-center text-center px-4 pt-1 pb-0 flex-shrink-0">
+        <div className="relative z-10 flex flex-col items-center text-center px-4 pt-0.5 pb-0 flex-shrink-0">
           {/* Avatar — Click to Show Full Image */}
           <div 
             onClick={() => setIsPhotoModalOpen(true)}
-            className="relative mb-1 cursor-pointer group"
+            className="relative mb-0.5 cursor-pointer group"
             title="Click to view full photo"
           >
             <div
               className="relative overflow-hidden rounded-full shadow-md transition-transform group-hover:scale-105"
               style={{
-                width: 108,
-                height: 108,
+                width: 96,
+                height: 96,
                 boxShadow: '0 4px 14px rgba(0, 0, 0, 0.12)'
               }}
             >
@@ -119,38 +122,38 @@ export default function NFCCard() {
           {/* Name */}
           <h1
             onClick={() => setIsBioModalOpen(true)}
-            className="text-[18.5px] sm:text-[20px] font-bold tracking-normal text-[#0e3124] leading-tight cursor-pointer hover:text-[#8c6023] transition-colors"
+            className="text-[17.5px] sm:text-[19px] font-bold tracking-normal text-[#0e3124] leading-tight cursor-pointer hover:text-[#8c6023] transition-colors"
             style={{ fontFamily: "'Playfair Display', Georgia, serif" }}
           >
             KM ANIL KUMAR
           </h1>
 
           {/* Designation & Roles */}
-          <p className="text-[#3a443e] text-[10px] sm:text-[10.5px] font-medium mt-0.5 leading-snug">
+          <p className="text-[#3a443e] text-[9.5px] sm:text-[10px] font-medium mt-0.5 leading-snug">
             Managing Director — Malabar Heritage Resorts & Spa
           </p>
-          <p className="text-[#4a554f] text-[9.5px] sm:text-[10px] font-normal leading-snug">
+          <p className="text-[#4a554f] text-[9px] sm:text-[9.5px] font-normal leading-snug">
             Former Government Official | Social & Sports Administrator
           </p>
 
           {/* Know More */}
           <button
             onClick={() => setIsBioModalOpen(true)}
-            className="mt-0.5 text-[10px] font-semibold text-[#8c6023] hover:text-[#5a3c14] tracking-wide cursor-pointer transition-colors"
+            className="mt-0.5 text-[9.5px] font-semibold text-[#8c6023] hover:text-[#5a3c14] tracking-wide cursor-pointer transition-colors"
           >
             Know More
           </button>
 
           {/* Golden Divider Accent */}
-          <div className="flex items-center justify-center my-1">
-            <div className="w-10 h-[1px] bg-[#d5a847]/40" />
-            <div className="w-5 h-[2px] bg-[#c89838] rounded-full mx-1.5" />
-            <div className="w-10 h-[1px] bg-[#d5a847]/40" />
+          <div className="flex items-center justify-center my-0.5">
+            <div className="w-8 h-[1px] bg-[#d5a847]/40" />
+            <div className="w-4 h-[2px] bg-[#c89838] rounded-full mx-1.5" />
+            <div className="w-8 h-[1px] bg-[#d5a847]/40" />
           </div>
         </div>
 
         {/* ===================== CONTACT INFO CARDS ===================== */}
-        <div className="relative z-10 px-3.5 sm:px-5 space-y-1.5 flex-1 flex flex-col justify-center min-h-0 my-0.5">
+        <div className="relative z-10 px-3.5 sm:px-5 space-y-1 sm:space-y-1.5 flex-1 flex flex-col justify-center min-h-0 my-0.5">
           {/* 1. Phone Card */}
           <div
             onClick={() => window.location.href = `tel:${phone}`}
@@ -237,7 +240,27 @@ export default function NFCCard() {
             </button>
           </div>
 
-          {/* 4. Location 1 — Malabar Heritage Resorts and Spa */}
+          {/* 4. Website Card */}
+          <a
+            href={websiteUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="flex items-center justify-between px-3 py-1.5 sm:py-2 bg-white border border-[#e8dec8] shadow-[0_1px_4px_rgba(0,0,0,0.03)] hover:border-[#c89838] transition-all cursor-pointer group"
+          >
+            <div className="flex items-center gap-3 min-w-0">
+              <div className="w-6 h-6 flex items-center justify-center flex-shrink-0 group-hover:scale-105 transition-transform">
+                <Globe className="w-4.5 h-4.5 text-[#0e3124]" />
+              </div>
+              <span className="text-[11.5px] sm:text-[12px] font-medium text-[#222a25] tracking-wide truncate group-hover:text-[#8c6023] transition-colors">
+                {displayWebsite}
+              </span>
+            </div>
+            <div className="p-1 text-[#8c6023] group-hover:text-[#5a3c14] flex-shrink-0">
+              <ExternalLink className="w-3.5 h-3.5" />
+            </div>
+          </a>
+
+          {/* 5. Location 1 — Malabar Heritage Resorts and Spa */}
           <a
             href={heritageMapUrl}
             target="_blank"
@@ -268,7 +291,7 @@ export default function NFCCard() {
             </div>
           </a>
 
-          {/* 5. Location 2 — Malabar Kovilakam */}
+          {/* 6. Location 2 — Malabar Kovilakam */}
           <a
             href={kovilakamMapUrl}
             target="_blank"
