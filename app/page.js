@@ -489,6 +489,10 @@ export default function NFCCard() {
                   </li>
                   <li className="flex items-start gap-2">
                     <span className="w-1.5 h-1.5 rounded-full bg-[#c89838] mt-1.5 flex-shrink-0" />
+                    <span><strong>Associate Joint Secretary</strong> – Kerala Olympic Association</span>
+                  </li>
+                  <li className="flex items-start gap-2">
+                    <span className="w-1.5 h-1.5 rounded-full bg-[#c89838] mt-1.5 flex-shrink-0" />
                     <span><strong>President</strong> – Federation of Kerala Hotel Association, Malappuram</span>
                   </li>
                   <li className="flex items-start gap-2">
