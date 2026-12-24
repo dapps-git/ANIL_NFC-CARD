@@ -499,13 +499,31 @@ export default function NFCCard() {
                     <span className="w-1.5 h-1.5 rounded-full bg-[#c89838] mt-1.5 flex-shrink-0" />
                     <span><strong>Joint Secretary</strong> – Kerala Olympic Association</span>
                   </li>
-                  <li className="flex items-start gap-2">
-                    <span className="w-1.5 h-1.5 rounded-full bg-[#c89838] mt-1.5 flex-shrink-0" />
-                    <span><strong>Past District Governor</strong> – Lions Clubs International</span>
+                  <li className="flex items-center gap-2">
+                    <span className="w-1.5 h-1.5 rounded-full bg-[#c89838] flex-shrink-0" />
+                    <span className="flex items-center gap-2 flex-wrap">
+                      <span><strong>Past District Governor</strong> – Lions Clubs International</span>
+                      <Image
+                        src="/images/lions-logo.jpg"
+                        alt="Lions Clubs International"
+                        width={24}
+                        height={24}
+                        className="w-6 h-6 object-contain flex-shrink-0 rounded-full"
+                      />
+                    </span>
                   </li>
-                  <li className="flex items-start gap-2">
-                    <span className="w-1.5 h-1.5 rounded-full bg-[#c89838] mt-1.5 flex-shrink-0" />
-                    <span><strong>Past President</strong> – Rotary Club, Manjeri</span>
+                  <li className="flex items-center gap-2">
+                    <span className="w-1.5 h-1.5 rounded-full bg-[#c89838] flex-shrink-0" />
+                    <span className="flex items-center gap-2 flex-wrap">
+                      <span><strong>Past President</strong> – Rotary International , Manjeri</span>
+                      <Image
+                        src="/images/rotary-logo.png"
+                        alt="Rotary International"
+                        width={24}
+                        height={24}
+                        className="w-6 h-6 object-contain flex-shrink-0"
+                      />
+                    </span>
                   </li>
                   <li className="flex items-start gap-2">
                     <span className="w-1.5 h-1.5 rounded-full bg-[#c89838] mt-1.5 flex-shrink-0" />
